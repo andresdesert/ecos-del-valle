@@ -6,7 +6,9 @@
 
 **Una expansión para Stardew Valley • Beta 0.30.0-beta.16 para Windows • Español e inglés**
 
-[**Descargar la beta para Windows**](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-0.30.0-beta.16.zip) · [Ver el avance de 56 segundos · MP4](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-ES.mp4) · [Subtítulos](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-ES.srt) · [SHA-256](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-0.30.0-beta.16.zip.sha256)
+[**Descargar en Nexus Mods**](https://www.nexusmods.com/stardewvalley/mods/57423?tab=files) · [Capturas de juego](https://www.nexusmods.com/stardewvalley/mods/57423?tab=images) · [Avance ilustrado en YouTube · 56 s](https://youtu.be/Ah8bMOYp79Y)
+
+[ZIP para Windows](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-0.30.0-beta.16.zip) · [SHA-256](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-0.30.0-beta.16.zip.sha256) · [Avance en MP4](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-ES.mp4) · [Subtítulos](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-ES.srt)
 
 Gus llama antes de abrir el Salón. Tiene un minuto. ¿Te acuerdas de aquel regalo que le llevaste? Él sí.
 
@@ -46,7 +48,7 @@ Stardew Valley 1.6.15 para Windows y [SMAPI](https://smapi.io/) 4.5.0 o posterio
 **Instalación**
 
 1. Cierra el juego y guarda una copia de tus partidas y otra de la carpeta Mods.
-2. Si actualizas, primero mueve tu carpeta **Ecos del Valle** a **Mods/.Ecos-viejo**. Conserva el punto inicial. Guarda cualquier respaldo anterior fuera de Mods. Después extrae la carpeta nueva **Ecos del Valle** dentro de **Mods**. Deja una sola copia activa. Inicia el juego con SMAPI y elige español o inglés.
+2. Si actualizas, crea **Mods/.Ecos-viejo** si no existe. Conserva el punto inicial. Saca de Mods cualquier respaldo anterior antes de mover la carpeta actual de **Ecos del Valle** a **.Ecos-viejo**. Evita mezclar los respaldos. Después extrae la carpeta nueva **Ecos del Valle** dentro de **Mods**. Deja una sola copia activa. Inicia el juego con SMAPI y elige español o inglés.
 3. Empieza en solitario, en una granja nueva o una copia de tu partida. Busca un cumpleaños y regala algo que le encante a ese vecino. Si tienes un teléfono en casa, quizá te llamen. A veces el valle se toma su tiempo.
 
 **Opcionales**
@@ -57,7 +59,12 @@ Ecos también reconoce Generic Mod Config Menu para algunos ajustes, y Chests An
 
 **Para volver atrás**
 
-Para volver atrás, cierra el juego y restaura las partidas y Mods desde el mismo respaldo. Para retirar un módulo, abre primero una copia y sigue [la guía de retirada](INSTALL.txt). Algunos comandos de limpieza actúan en el momento. Antes de retirar Mareas, vacía en casa las botellas sin enviar y abre las que hayan vuelto. Al confirmar se pierde lo que quede sellado, incluso en el mar. Esta beta está pensada para jugar en solitario. Falta probar el cooperativo.
+Cierra el juego y restaura las partidas y la carpeta Mods desde el mismo respaldo. Para retirar un módulo, abre primero una copia y sigue [la guía de retirada](INSTALL.txt). Esta beta está pensada para jugar en solitario. Falta probar el cooperativo.
+
+> [!WARNING]
+> **Antes de retirar Ecos de las profundidades**, cobra en el Gremio y la Forja, elige tu premio y duerme con espacio en la mochila. Espera a volver a la granja. En esta beta, `dungeons_uninstall` elimina de inmediato los premios pendientes.
+>
+> **Antes de retirar Mareas**, vacía en casa las botellas sin enviar y abre las que hayan vuelto. Al confirmar se pierde lo que quede sellado, incluso en el mar.
 
 ## Créditos y una nota del autor
 
@@ -65,7 +72,7 @@ Para volver atrás, cierra el juego y restaura las partidas y Mods desde el mism
 
 **Uso de IA.** Usé herramientas de IA para el código, los diálogos, las traducciones, los gráficos y esta página. Dirigí el proyecto y lo probé junto a Gabi. «Gotas», la música original del avance, se generó con IA y se sintetizó localmente a partir de código.
 
-Si algo falla, [informa del problema en GitHub](https://github.com/andresdesert/ecos-del-valle/issues/new/choose) o deja un comentario en Nexus Mods. Incluye la versión, qué hiciste, qué esperabas y qué pasó. Si no puedes avanzar, menciona el último paso que completaste y qué te falta. No compartas datos personales, partidas ni registros. Y si te gustó, me encantaría saber qué momento te dio ganas de jugar un día más.
+Si algo falla, [informa del problema en GitHub](https://github.com/andresdesert/ecos-del-valle/issues/new/choose) o [informa del error en Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/57423?tab=bugs). Incluye la versión, qué hiciste, qué esperabas y qué pasó. Si no puedes avanzar, menciona el último paso que completaste y qué te falta. No compartas datos personales, partidas ni registros. Y si te gustó, me encantaría saber qué momento te dio ganas de jugar un día más.
 
 **Si te gustó esta beta y veo que hay ganas de jugar más, quiero llevar Ecos del Valle hasta el final. Muchas gracias por probarlo.**
 

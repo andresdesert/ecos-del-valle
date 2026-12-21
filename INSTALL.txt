@@ -57,7 +57,7 @@ Returning to your previous game
     Make space on the farm for green recovery chests. Processing stops.
   Run only the relevant _uninstall command below in the SMAPI console. Read its
   response. If it refuses, keep the module installed. Check for items on the ground
-  after Chest Sorter, and near the farmhouse and in Lost and Found after Dungeons.
+  after Chest Sorter, and near the farmhouse and in Lost and Found after Echoes of the Depths.
   Check the result before sleeping. If anything looks wrong, leave without saving and
   keep the module installed. Otherwise, sleep to save, exit and remove that module folder.
 
@@ -118,7 +118,7 @@ Volver a la versión anterior
     allí. Deja sitio en la granja para los cofres verdes. Los procesos se interrumpen.
   Ejecuta en la consola de SMAPI solo el comando _uninstall del módulo que vas a quitar.
   Lee la respuesta. Si rechaza la retirada, deja el módulo instalado. Revisa el suelo
-  tras retirar Cofres. Tras retirar Mazmorras, mira junto a la casa y en Objetos perdidos.
+  tras retirar Cofres. Tras retirar Ecos de las profundidades, mira junto a la casa y en Objetos perdidos.
   Revisa el resultado antes de dormir. Si algo falla, sal sin guardar y deja el módulo
   instalado. Si todo está bien, duerme para guardar, sal del juego y retira su carpeta.
 
