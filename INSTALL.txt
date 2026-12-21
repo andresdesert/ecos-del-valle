@@ -1,0 +1,156 @@
+ECOS DEL VALLE  /  ECHOES OF THE VALLEY
+0.30.0-beta.16    •    Windows    •    English / Español
+
+EN
+--
+A birthday gift. A bottle at sea. One more floor underground.
+It all comes back.
+
+For Stardew Valley 1.6.15 on Windows. Requires SMAPI 4.5.0 or later (tested with 4.5.2).
+Get SMAPI from https://smapi.io/ . Harmony comes with SMAPI. The base pack works without
+Stardew Valley Expanded or Content Patcher. For Expanded, follow its own dependency list.
+This beta is intended for single-player. Co-op has not been verified for this release.
+
+Install or update
+  1. Close the game. Back up your saves and your entire Mods folder together.
+     On Windows the saves are usually in %APPDATA%\StardewValley\Saves.
+  2. Updating? Create Mods\.Ecos-viejo if needed. Keep the leading dot.
+     If it already contains Ecos del Valle, move that earlier backup outside Mods.
+     Now move your current Ecos del Valle folder into .Ecos-viejo.
+     For older installations, move the individual Ecos module folders into .Ecos-viejo instead.
+     Never overwrite an earlier backup. Keep unrelated mods in place.
+  3. Extract the new Ecos del Valle folder into Stardew Valley\Mods. Check for 14
+     module folders inside (13 gameplay mods and the installation checker). Avoid duplicates.
+  4. Launch with SMAPI. Choose English or Spanish in the game. Check your mod settings.
+     Modules look for config.json in .Ecos-viejo or their backup. Keep a separate backup
+     until you are happy with the update. Try a fresh farm or a copy of your save first.
+
+First steps
+  • Check your mailbox. Hang a calendar at home. Robin sells a replacement.
+  • Take Willy's invitation to the beach. Read each letter, then check the shore on later days.
+  • From year two, look to the left of the volcano forge. The small door needs no key.
+  • If you use Expanded, show Lance your Valley Book after Monster Crops. Otherwise, befriend Linus.
+  • At seven hearts, talk to Leo after he moves to the valley. Leave your hands empty.
+    Craft a birdbath with 50 stone and 40 fiber. Put it outdoors within two tiles of a
+    mature tree, water it once and watch. Leave space for saplings to grow.
+    If you decline, talk to Leo again in a week.
+
+Returning to your previous game
+  Close the game. Restore both saves and Mods from the same backup.
+  To remove a module from an existing save, first make a fresh backup and load a copy.
+  Read this list first. Some commands act immediately, for the whole save.
+  Use a copy as host. Leave menus and cutscenes. Make room in your backpack.
+  • Echoes of the Depths. Collect Guild and Forge rewards, choose your prize and
+    sleep with free slots. Wait until you are back on the farm. Any rewards that
+    are still pending are lost when you remove this module.
+  • Birds and Echoes of the Sea. Collect gifts from birdbaths. Hold an unsent bottle
+    at home, use the action button over an empty tile and choose Take it out. Open
+    returned bottles. Confirming removal deletes all bottles, including those at sea,
+    their remaining contents and the entire save's progress in Echoes of the Sea.
+  • Oracle. Empty the table first. It will be removed. Keep the module installed if
+    you still have the Distiller, potions, a delivery or an unfinished order.
+  • Valley Trades. Settle all orders first. Cleanup removes Four Seasons Shrubs,
+    seeds and the recipe as well as jobs, rentals and loans.
+  • Karma & Fortune. Take everything off furniture. Cleanup includes the furniture,
+    cursed plants, seeds, fruit, tea, its recipe and the dark fertilizer.
+  • SVE compatibility. Empty the cellar pots, close chests and leave the cellar.
+    Make space on the farm for green recovery chests. Processing stops.
+  Run only the relevant _uninstall command below in the SMAPI console. Read its
+  response. If it refuses, keep the module installed. Check for items on the ground
+  after Chest Sorter, and near the farmhouse and in Lost and Found after Dungeons.
+  Check the result before sleeping. If anything looks wrong, leave without saving and
+  keep the module installed. Otherwise, sleep to save, exit and remove that module folder.
+
+ES
+--
+Un regalo de cumpleaños. Una botella en el mar. Un piso más bajo tierra.
+Todo vuelve.
+
+Para Stardew Valley 1.6.15 en Windows. Requiere SMAPI 4.5.0 o posterior (probado con 4.5.2).
+Descarga SMAPI en https://smapi.io/ . Harmony ya viene incluido. Puedes jugar sin
+Stardew Valley Expanded ni Content Patcher. Si usas Expanded, sigue su lista de requisitos.
+Esta beta está pensada para jugar en solitario. Falta verificar el cooperativo en esta versión.
+
+Instalación o actualización
+  1. Cierra el juego. Guarda juntas una copia de tus partidas y otra de toda la carpeta Mods.
+     En Windows las partidas suelen estar en %APPDATA%\StardewValley\Saves.
+  2. Si actualizas, crea Mods\.Ecos-viejo si no existe. Conserva el punto inicial.
+     Si ya contiene una carpeta Ecos del Valle, mueve ese respaldo anterior fuera de Mods.
+     Ahora mueve la carpeta Ecos del Valle actual a .Ecos-viejo.
+     Si antes tenías los módulos de Ecos separados, muévelos a .Ecos-viejo.
+     Conserva los respaldos anteriores y deja los demás mods donde están.
+  3. Extrae la carpeta nueva Ecos del Valle dentro de Stardew Valley\Mods. Debe contener
+     14 carpetas (13 mods de juego y el verificador de instalación). Evita duplicados.
+  4. Abre el juego con SMAPI. Elige español o inglés y revisa tus opciones. Los módulos buscan
+     config.json en .Ecos-viejo o en su respaldo. Conserva una copia aparte y prueba primero
+     en una granja nueva o una copia de tu partida.
+
+Primeros pasos
+  • Mira el buzón. Cuelga un calendario en casa. Si lo pierdes, Robin vende otro.
+  • Cuando leas la invitación de Willy, ve a la playa. Vuelve a revisar la orilla otros días.
+  • Desde el año dos, mira a la izquierda de la forja del volcán. La puerta pequeña abre sin llave.
+  • Con Expanded, muestra el Libro del valle a Lance después de Cultivos de monstruos.
+    Sin esa expansión, entabla amistad con Linus.
+  • Cuando Leo viva en el valle y tengas siete corazones con él, háblale con las manos
+    vacías. Fabrica la fuente con 50 piedras y 40 fibras. Colócala al aire libre a dos
+    casillas o menos de un árbol adulto y riégala una vez. Deja espacio a los retoños.
+    Si le dices que ahora no, vuelve a hablar con él en una semana.
+
+Volver a la versión anterior
+  Cierra el juego y restaura las partidas y Mods desde el mismo respaldo.
+  Antes de retirar un módulo, haz otro respaldo y abre una copia de la partida.
+  Lee esta lista primero. Algunos comandos actúan en el momento y sobre toda la partida.
+  Usa una copia como anfitrión. Cierra los menús, termina las escenas y deja sitio en la mochila.
+  • Ecos de las profundidades. Cobra en el Gremio y la Forja, elige tu premio y
+    duerme con espacio libre. Espera a estar de vuelta en la granja. La retirada
+    borra los premios pendientes.
+  • Aves y Mareas. Recoge los regalos de las fuentes. Sostén cada botella sin enviar
+    en casa, pulsa el botón de acción sobre una casilla vacía y elige Sacarlo. Abre las
+    que hayan vuelto. Al confirmar se pierden todas las botellas, incluso las del mar,
+    lo que lleven dentro y el progreso de Mareas de toda la partida.
+  • Oráculo. Vacía la mesa antes de retirarla. Conserva el módulo si queda el Destilador,
+    alguna poción, una entrega o un pedido pendiente.
+  • Oficios. Resuelve los pedidos antes. La limpieza quita los arbustos de las 4
+    estaciones, sus semillas y la receta, además de oficios, alquileres y préstamos.
+  • Karma y Fortuna. Vacía los muebles. La limpieza incluye los muebles, las plantas,
+    semillas y frutas malditas, el té, su receta y el abono sombrío.
+  • Compatibilidad SVE. Vacía las macetas de la bodega, cierra los cofres y sal de
+    allí. Deja sitio en la granja para los cofres verdes. Los procesos se interrumpen.
+  Ejecuta en la consola de SMAPI solo el comando _uninstall del módulo que vas a quitar.
+  Lee la respuesta. Si rechaza la retirada, deja el módulo instalado. Revisa el suelo
+  tras retirar Cofres. Tras retirar Mazmorras, mira junto a la casa y en Objetos perdidos.
+  Revisa el resultado antes de dormir. Si algo falla, sal sin guardar y deja el módulo
+  instalado. Si todo está bien, duerme para guardar, sal del juego y retira su carpeta.
+
+Commands by module / Comandos por módulo
+  Birthday Reminder       birthday_uninstall     Chest Sorter          cs_uninstall
+  Echoes of the Depths    dungeons_uninstall     Karma & Fortune       karma_uninstall
+  LAM Gossip Paper        lam_uninstall          Valley Trades         oficios_uninstall
+  Rasmodius' Oracle       oracle_uninstall       Restless Mannequins   rm_uninstall
+  Super Computer          sc_uninstall           SVE & Co-op Compatibility  svefixes_uninstall
+  Slime Hutch Breeder     crio_uninstall         Echoes of the Sea     mar_uninstall
+  Install Checker         ic_uninstall
+  Birds of the Valley     aves_uninstall        (preview / vista previa)
+  Confirmation / Confirmación
+    cs_uninstall confirm · sc_uninstall confirm   (host only / solo anfitrión)
+    karma_uninstall confirm · oficios_uninstall confirm   (host only / solo anfitrión)
+    oracle_uninstall confirm   (preview first / consulta primero)
+    lam_uninstall confirm · rm_uninstall confirm
+    mar_uninstall confirm · aves_uninstall confirm
+    Read the warning first. / Lee primero la advertencia.
+
+Help and bug reports / Ayuda y errores
+  https://github.com/andresdesert/ecos-del-valle/issues/new/choose
+  https://www.nexusmods.com/stardewvalley/mods/57423
+  Game & SMAPI versions · Expanded yes/no / Versiones del juego y SMAPI · Expanded sí/no
+  Choose English or Spanish. Include the version, the steps, what you expected
+  and what happened. If stuck, name the quest, missing item and last completed step.
+  A cropped screenshot is optional. Remove personal details. Never attach saves
+  or logs. This public build does not use F9 for reports.
+
+  Elige español o inglés. Indica la versión, los pasos, qué esperabas y qué pasó.
+  Si no puedes avanzar, indica la misión, el objeto que falta y el último paso.
+  La captura es opcional. Recórtala y oculta los datos personales. No adjuntes
+  partidas ni registros. Esta versión pública no usa F9 para reportes.
+
+andresdesert  •  Credits / Créditos  CREDITS.md  •  Code / Código  LICENSE.txt  •  Art / Arte  ASSETS.md

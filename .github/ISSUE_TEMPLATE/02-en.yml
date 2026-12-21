@@ -1,0 +1,59 @@
+name: "English · Report a problem"
+description: "Tell us if you're stuck, lost an item or didn't get something the game promised."
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Ecos del Valle · Windows beta · Single-player**
+
+        This report is public. Use a short title and report one problem at a time.
+        Leave out names, personal details and file paths. Don't attach saves or SMAPI logs.
+  - type: dropdown
+    id: problem
+    attributes:
+      label: "What went wrong?"
+      options:
+        - "I can't progress"
+        - "I lost an item"
+        - "I met the requirements, but the promised event or reward never came"
+        - "Something else"
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: "Ecos del Valle and SMAPI versions"
+      description: "If you don't know a version, write “not sure”."
+      placeholder: "Ecos del Valle 0.30.0-beta.16, SMAPI 4.5.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: expanded
+    attributes:
+      label: "Do you use Stardew Valley Expanded?"
+      options:
+        - "Yes"
+        - "No"
+        - "I'm not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Where were you and what did you do?"
+      description: "List the last few steps you remember. Include the day, floor or menu if it helps. You don't need to trigger the problem again."
+      placeholder: |
+        1. In year two, I went to the volcano forge.
+        2. I tried to open the small door on the left.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "What did you expect and what happened?"
+      description: "If you lost an item, tell us what it was and when you last saw it. If the game promised something, tell us what it said. Screenshots are optional. Crop them and cover personal details before uploading."
+      placeholder: |
+        I expected to go inside.
+        The door stayed shut and no message appeared.
+    validations:
+      required: true

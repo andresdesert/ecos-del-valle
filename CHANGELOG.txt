@@ -1,0 +1,35 @@
+ECOS DEL VALLE  •  0.30.0-beta.16
+
+ENGLISH
+Birds of the Valley joins the pack. Once Leo has moved to the valley, talk to him
+at seven hearts. Build the birdbath near a grown tree and water it once.
+
+A single version across all 14 modules. The optional guild challenges now spell out
+where each descent begins. Infinite Echo lets you retry an unfinished room on a
+lower unlocked difficulty. The reward chest keeps items that won't fit.
+
+The forge in the volcano has a visible entrance and a clue. The Valley Book has
+a recovery route, and the wizard can offer the crystal ball again when you free a slot.
+Cancel opening a message in a bottle and its contents stay inside.
+The sailor and the witch have a way to deliver letters stuck in older saves.
+
+Visual changes include cursed objects, enemies, slime companions and guild gear.
+The public build omits the F9 recorder and desktop log copies.
+Single-player beta for Windows. Back up before updating.
+
+ESPAÑOL
+Llega Aves del valle. Cuando Leo se haya mudado al valle, habla con él al llegar a
+siete corazones. Coloca la fuente junto a un árbol adulto y riégala una vez.
+
+Una sola versión para los 14 módulos. Los retos opcionales del gremio explican
+dónde empieza cada descenso. Eco Infinito permite repetir una sala pendiente en
+un eco menor ya desbloqueado. El arcón conserva lo que no cabe en la mochila.
+
+La forja del volcán tiene una entrada visible y una pista. El Libro del valle se
+puede recuperar. El Mago vuelve a ofrecer la esfera cuando haces sitio.
+Puedes cancelar el desarmado de una botella sin perder su contenido.
+Las cartas del marinero y la Bruja que quedaron en cola pueden volver a salir.
+
+Cambios visuales en objetos malditos, enemigos, babas y equipo del gremio.
+La versión pública excluye el registro de F9 y las copias de logs en el Escritorio.
+Beta para Windows en solitario. Haz un respaldo antes de actualizar.

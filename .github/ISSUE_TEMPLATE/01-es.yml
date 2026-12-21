@@ -1,0 +1,59 @@
+name: "Español · Informar de un problema"
+description: "Cuéntanos si no puedes avanzar, perdiste un objeto o no se cumplió algo que el juego te prometió."
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Ecos del Valle · Beta para Windows · Un jugador**
+
+        Este informe es público. Escribe un título breve y cuenta un problema por informe.
+        Omite nombres, datos personales y rutas de archivos. No adjuntes partidas ni registros de SMAPI.
+  - type: dropdown
+    id: problem
+    attributes:
+      label: "¿Qué problema tuviste?"
+      options:
+        - "No puedo avanzar"
+        - "Perdí un objeto"
+        - "Cumplí los requisitos, pero no ocurrió lo prometido"
+        - "Otro problema"
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: "Versiones de Ecos del Valle y SMAPI"
+      description: "Si no sabes alguna, escribe «no lo sé»."
+      placeholder: "Ecos del Valle 0.30.0-beta.16, SMAPI 4.5.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: expanded
+    attributes:
+      label: "¿Usas Stardew Valley Expanded?"
+      options:
+        - "Sí"
+        - "No"
+        - "No lo sé"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "¿Dónde estabas y qué hiciste?"
+      description: "Cuenta los últimos pasos que recuerdes. Incluye el día, el piso o el menú si ayudan. No hace falta que repitas el problema."
+      placeholder: |
+        1. En el segundo año fui a la forja del volcán.
+        2. Intenté abrir la puerta pequeña de la izquierda.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "¿Qué esperabas y qué pasó?"
+      description: "Si perdiste un objeto, indica cuál y cuándo lo viste por última vez. Si el juego te prometió algo, cuenta qué decía. La captura es opcional. Recórtala y tapa los datos personales antes de subirla."
+      placeholder: |
+        Esperaba poder entrar.
+        La puerta siguió cerrada y no apareció ningún mensaje.
+    validations:
+      required: true
