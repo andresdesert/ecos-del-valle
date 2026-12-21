@@ -6,7 +6,9 @@
 
 **A Stardew Valley expansion • Windows beta 0.30.0-beta.16 • English & Español**
 
-[**Download the Windows beta**](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-0.30.0-beta.16.zip) · [Watch the 56-second trailer · MP4](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-EN.mp4) · [Captions](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-EN.srt) · [SHA-256](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-0.30.0-beta.16.zip.sha256)
+[**Download on Nexus Mods**](https://www.nexusmods.com/stardewvalley/mods/57423?tab=files) · [Gameplay screenshots](https://www.nexusmods.com/stardewvalley/mods/57423?tab=images) · [Illustrated trailer on YouTube · 56 s](https://youtu.be/Qe4zYPiS--Q)
+
+[Windows ZIP](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-0.30.0-beta.16.zip) · [SHA-256](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-0.30.0-beta.16.zip.sha256) · [Trailer MP4](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-EN.mp4) · [Captions](https://github.com/andresdesert/ecos-del-valle/releases/download/v0.30.0-beta.16/Ecos-del-Valle-EN.srt)
 
 Gus calls before the Saloon opens. He only has a minute. Remember that gift you gave him? He does.
 
@@ -46,7 +48,7 @@ Stardew Valley 1.6.15 for Windows and [SMAPI](https://smapi.io/) 4.5.0 or later.
 **Installation**
 
 1. Close the game. Back up your saves and your Mods folder.
-2. Updating? First move your current **Ecos del Valle** folder into **Mods/.Ecos-viejo**. Keep the leading dot. Store any earlier backup outside Mods. Then extract the new **Ecos del Valle** folder into **Mods**. Keep one active copy. Start the game through SMAPI and choose English or Spanish.
+2. Updating? Create **Mods/.Ecos-viejo** if needed. Keep the leading dot. Move any earlier backup outside Mods before moving your current **Ecos del Valle** folder into **.Ecos-viejo**. Never merge backups. Then extract the new **Ecos del Valle** folder into **Mods**. Keep one active copy. Start the game through SMAPI and choose English or Spanish.
 3. Start in single-player on a new farm or a copy of your save. Check the calendar for a birthday and give that neighbor a gift they love. With a phone in the farmhouse, you might get a call. Give the valley a little time.
 
 **Optional extras**
@@ -57,7 +59,12 @@ Ecos also recognizes Generic Mod Config Menu for some settings, along with Chest
 
 **Going back to your previous save**
 
-To roll back, close the game and restore your saves and Mods folder from the same backup. To remove a module, load a copy first and follow the instructions in [the removal guide](INSTALL.txt). Some cleanup commands act immediately. Before removing Echoes of the Sea, empty unsent bottles at home and open any that came back. Confirming removal deletes anything still sealed, even at sea. This beta is intended for single-player. Co-op is unverified.
+Close the game and restore your saves and Mods folder from the same backup. To remove a module, load a copy first and follow [the removal guide](INSTALL.txt). This beta is intended for single-player. Co-op is unverified.
+
+> [!WARNING]
+> **Before removing Echoes of the Depths**, collect your Guild and Forge rewards, choose your prize and sleep with free backpack slots. Wait until you're back on the farm. In this beta, `dungeons_uninstall` immediately deletes pending rewards.
+>
+> **Before removing Echoes of the Sea**, empty unsent bottles at home and open any that came back. Confirming removal deletes anything still sealed, even at sea.
 
 ## Credits and a note from the creator
 
@@ -65,7 +72,7 @@ To roll back, close the game and restore your saves and Mods folder from the sam
 
 **AI disclosure.** I used AI tools for code, dialogue, translation, graphics and this page. I directed the project and tested it with Gabi. “Gotas,” the original trailer music, was generated with AI and synthesized locally from code.
 
-If something goes wrong, [report it on GitHub](https://github.com/andresdesert/ecos-del-valle/issues/new/choose) or use the Nexus Mods discussion. Include the version, what you did, what you expected and what happened. If you're stuck, tell me the last step you finished and what you're missing. Leave out personal details, saves and logs. And if you enjoyed it, I'd love to know which moment made you want to play one more day.
+If something goes wrong, [report it on GitHub](https://github.com/andresdesert/ecos-del-valle/issues/new/choose) or [report a bug on Nexus Mods](https://www.nexusmods.com/stardewvalley/mods/57423?tab=bugs). Include the version, what you did, what you expected and what happened. If you're stuck, tell me the last step you finished and what you're missing. Leave out personal details, saves and logs. And if you enjoyed it, I'd love to know which moment made you want to play one more day.
 
 **If you enjoyed this beta, I’d love to hear from you. With your support, I want to finish the story of Ecos del Valle. Thanks for playing.**
 
